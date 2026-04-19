@@ -18,6 +18,7 @@ return new class extends Migration
             $table->string('serial_number');
             $table->string('location')->nullable(); // kde v budove sa nachádza
             $table->timestamps();
+            // plus ip_address bude přidáno v další migraci
         });
     }
 

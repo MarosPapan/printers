@@ -18,6 +18,7 @@ return new class extends Migration
             $table->integer('quantity')->default(1);
             $table->timestamp('released_at');
             $table->timestamps();
+            // plus user_name bude přidáno v další migraci
         });
     }
 
